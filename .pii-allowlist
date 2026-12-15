@@ -1,0 +1,11 @@
+# PII scanner allowlist - reviewed false positives.
+# <sha256 of rule+path+value>  # rule  path   |   path:<wildcard> to skip files
+4591b8b474896b2a25204a4f4cf1f3d45c22c046dc8e108e5cb6812ade4d9a35  # ipv4-public  EA-Regulatory-Appeals-Download/.project/globalVariables.json
+638c3b644803b8308f0e957824a6edb24f3babbd335775e734751ef014f25d5d  # ipv4-public  EA-Regulatory-Appeals-Download/.project/globalVariables.json
+858206fd7cfa317b0fd91eeb92367b4fce4a9423f0dd87bf5776b3f9140a3e42  # ipv4-public  EA-Regulatory-Appeals-Download/.objects/luvs/.metadata
+e79ad2375523d426dfdff8f436249abe18e4d071f8497c29ecbe2c6f8989458c  # ipv4-public  EA-Regulatory-Appeals-Download/.objects/luvs/.metadata
+0285b5e18a7b5c20f2dd511797dae69bfe27a01fc1969641a4d30ce8bc4b043e  # ipv4-public  EA-Regulatory-Appeals-Download/project.json
+5dd1a19ea0bddbee0ccffee2e3845560b85e440f9ac85bd3cd0e91ac0b88535c  # ipv4-public  EA-Regulatory-Appeals-Download/.objects/luvs/4NSj/.metadata
+49dca786bde458795a05a23deb53acba18d9adbac5a232e64fdf3e8387a87084  # ipv4-public  EA-Regulatory-Appeals-Download/.objects/luvs/4NSj/.metadata
+51d7f49823704de8a2d6853a33f946512e6cd3080ac785116741863ac71977f5  # credit-card  EA-Regulatory-Appeals-Download/Framework/RetryCurrentTransaction.xaml
+1ee114afcfd3b9a828745beb18733849a5b23a6d1aafa8daef2c3c814b99c508  # ipv4-public  EA-Regulatory-Appeals-Download/.objects/.metadata
