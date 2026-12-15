@@ -16,6 +16,18 @@
       "IsPrincipal": true,
       "ArgumentType": 0,
       "DataSourceItems": null
+    },
+    {
+      "Name": "in_strFileName",
+      "DisplayName": "in_strFileName",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "RAPAPP",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
     }
   ]
 }

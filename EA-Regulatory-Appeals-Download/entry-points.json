@@ -10,6 +10,11 @@
         "properties": {
           "in_boolUnattended": {
             "type": "boolean"
+          },
+          "in_strFileName": {
+            "type": "string",
+            "x-default-expression": "\"NIRSBI\"",
+            "default": "NIRSBI"
           }
         },
         "required": []
